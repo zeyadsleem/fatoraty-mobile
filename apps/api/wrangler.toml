@@ -1,0 +1,16 @@
+name = "fatoraty-api"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# Shared contract package lives outside apps/api; point its deps at the API's copies.
+alias = { "@orpc/contract" = "./node_modules/@orpc/contract/dist/index.mjs", "zod" = "./node_modules/zod/index.js" }
+
+[vars]
+BETTER_AUTH_URL = "https://fatoraty-api.zeyadsleem1.workers.dev"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "fatoraty-db"
+database_id = "ae5003d2-1edd-4609-bd84-ab77ce4b66bf"
+migrations_dir = "migrations"

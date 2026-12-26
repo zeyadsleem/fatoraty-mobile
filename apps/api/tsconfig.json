@@ -1,0 +1,47 @@
+{
+ "compilerOptions": {
+  "module": "ESNext",
+  "moduleResolution": "bundler",
+  "noEmit": true,
+  "skipLibCheck": true,
+  "strict": true,
+  "target": "ES2022",
+  "types": [
+   "@cloudflare/workers-types"
+  ],
+  "paths": {
+   "zod": [
+    "./node_modules/zod"
+   ],
+   "@orpc/contract": [
+    "./node_modules/@orpc/contract/dist/index.d.mts"
+   ],
+   "@orpc/server": [
+    "./node_modules/@orpc/server"
+   ],
+   "better-auth": [
+    "./node_modules/better-auth"
+   ],
+   "better-auth/*": [
+    "./node_modules/better-auth/dist/*"
+   ],
+   "drizzle-orm": [
+    "./node_modules/drizzle-orm"
+   ],
+   "drizzle-orm/*": [
+    "./node_modules/drizzle-orm/*"
+   ],
+   "hono": [
+    "./node_modules/hono"
+   ],
+   "hono/*": [
+    "./node_modules/hono/dist/*"
+   ]
+  }
+ },
+ "include": [
+  "src",
+  "../../packages/contracts/src",
+  "../../packages/domain/src"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "فاتورتي",
+    "slug": "fatoraty",
+    "scheme": "fatoraty",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.zeyadsleem.fatoraty"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "extra": {
+      "apiUrl": "https://fatoraty-api.zeyadsleem1.workers.dev"
+    }
+  }
+}

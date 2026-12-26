@@ -1,0 +1,26 @@
+{
+ "dependencies": {
+  "@orpc/contract": "^1.17.4",
+  "@orpc/server": "^1.17.4",
+  "better-auth": "^1.7.31",
+  "drizzle-orm": "^0.45.4",
+  "hono": "^5.0.5",
+  "zod": "^4.0.0"
+ },
+ "devDependencies": {
+  "alchemy": "2.0.0-beta.88",
+  "drizzle-kit": "^0.31.11",
+  "tsx": "^4.0.0",
+  "typescript": "~5.9.0",
+  "wrangler": "^4.0.0"
+ },
+ "name": "@fatoraty/api",
+ "private": true,
+ "scripts": {
+  "deploy": "wrangler deploy",
+  "dev": "wrangler dev",
+  "test": "tsx --test test/concurrency.test.ts test/client-api.test.ts",
+  "typecheck": "../mobile/node_modules/.bin/tsc --noEmit -p tsconfig.json"
+ },
+ "type": "module"
+}
